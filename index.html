@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>DOM 실습</title>
+    </head>
+    <body>
+        <!--1번-->
+        <h1 id = "title">처음 제목입니다.</h1>
+        <button id = "changeButton">제목 바꾸기</button>
+
+        <!--2번-->
+        <h1 id = "title2">스타일 변경예제</h1>
+        <button id = "styleButton">스타일 바꾸기</button>
+
+        <!--3번-->
+        <h1>이미지 속성 변경</h1>
+        <img id = "image" alt="이미지가 여기에 표시됩니다.">
+        <br>
+        <br>
+        <button id = "imageButton">이미지 보이기</button>
+
+        <script>
+            //1번
+            document.getElementById('changeButton').onclick = function () {
+                document.getElementById('title').textContent = "JavaScript로 제목을 바꿧습니다.";
+            }
+            
+            //2번
+            let title2 = document.getElementById('title2');
+            let stylebutton = document.getElementById('styleButton');
+
+            stylebutton.onclick = function () {
+                title2.style.color = "white";
+                title2.style.backgroundColor = "blue";
+                title2.style.padding = "10px";
+            }
+
+            //3번
+            let image = document.getElementById('image');
+            let imagebutton = document.getElementById('imageButton');
+
+            imagebutton.onclick = function () {
+                image.src = "https://placehold.co/300x200";
+                image.width = 300;
+                image.height = 200;
+            }
+        </script>
+    </body>
+</html>
